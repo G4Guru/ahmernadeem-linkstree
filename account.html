@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ahmer | Accounts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+
+    <div class="page">
+        <div class="card">
+
+            <!-- Profile -->
+            <img src="img/profile.png" class="avatar">
+            <h1>Ahmer Nadeem</h1>
+            <p class="bio">
+                Full-stack developer building powerful <br> products
+                where clean code meets smart design.
+            </p>
+
+            <!-- Accounts Table -->
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Account Number</th>
+                            <th>Tag</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>AhmerNadeem</td>
+                            <td>
+                                <span class="acc-no">03039694437</span>
+                                <i class="fa-regular fa-copy copy-btn" onclick="copyText('03039694437')"></i>
+                            </td>
+                            <td>JazzCash</td>
+                        </tr>
+
+                        <tr>
+                            <td>AhmerNadeem</td>
+                            <td>
+                                <span class="acc-no">03039694437</span>
+                                <i class="fa-regular fa-copy copy-btn" onclick="copyText('03039694437')"></i>
+                            </td>
+                            <td>NayaPay</td>
+                        </tr>
+
+                        <tr>
+                            <td>AhmerNadeem</td>
+                            <td>
+                                <span class="acc-no">12837901963103</span>
+                                <i class="fa-regular fa-copy copy-btn" onclick="copyText('12837901963103')"></i>
+                            </td>
+                            <td>HBL</td>
+                        </tr>
+
+                        <!-- <tr>
+                            <td>AhmerNadeem</td>
+                            <td>
+                                <span class="acc-no">12345678910</span>
+                                <i class="fa-regular fa-copy copy-btn" onclick="copyText('12345678910')"></i>
+                            </td>
+                            <td>Payoneer</td>
+                        </tr> -->
+                    </tbody>
+                </table>
+            </div>
+            <a href="index.html" class="back-btn">
+                <i class="fa-solid fa-arrow-left"></i> Back to Profile
+            </a>
+
+            <!-- Social Icons -->
+            <div class="icons">
+                <a href="https://wa.me/923234680360?text=Hello!" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/alpha_7.0.2/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/ahmer-nadeem-641432230/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/G4Guru" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:ahmernadeem71@gmail.com?subject=Hello%20Ahmer&body=Hi%20Ahmer,%0A%0A"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Copy Script -->
+    <script>
+        function copyText(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert("Account number copied!");
+            });
+        }
+    </script>
+
+</body>
+
+</html>
